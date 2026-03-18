@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You're Invited! ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Abril+Fatface&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="page-wrap">
+
+        <!-- ── HERO ── -->
+        <section class="hero">
+            <div class="hero-pill">✨ MAGIC IS IN THE AIR ✨</div>
+            <h1 class="hero-title">You're<br><em>Invited!</em></h1>
+            <p class="hero-sub">To a whimsical birthday<br>🌟 adventure</p>
+        </section>
+
+        <!-- ── PARTY HIGHLIGHTS ── -->
+        <section class="card-section">
+            <p class="section-label">PARTY HIGHLIGHTS</p>
+            <div class="highlights-grid">
+                <div class="highlight-item"><span class="hi-icon">🪄</span><span class="hi-text">MAGIC SHOW</span></div>
+                <div class="highlight-item"><span class="hi-icon">💃</span><span class="hi-text">DANCE FLOOR</span></div>
+                <div class="highlight-item"><span class="hi-icon">🧁</span><span class="hi-text">SWEET TREATS</span></div>
+                <div class="highlight-item"><span class="hi-icon">📸</span><span class="hi-text">PHOTO BOOTH</span></div>
+                <div class="highlight-item"><span class="hi-icon">🎸</span><span class="hi-text">LIVE MUSIC</span></div>
+            </div>
+        </section>
+
+        <!-- ── THE MAGIC PLAN ── -->
+        <section class="plan-section">
+            <h2 class="plan-title">The Magic Plan</h2>
+            <div class="plan-card">
+                <div class="plan-icon-wrap">
+                    <div class="plan-icon cal-icon">
+                        <div class="cal-top">JUN</div>
+                        <div class="cal-num">17</div>
+                    </div>
+                </div>
+                <div class="plan-info">
+                    <div class="plan-main">Saturday, June 17</div>
+                    <div class="plan-detail">2:00 PM – 5:00 PM</div>
+                </div>
+            </div>
+            <div class="plan-card">
+                <div class="plan-icon-wrap">
+                    <div class="plan-icon sparkle-icon">✨</div>
+                </div>
+                <div class="plan-info">
+                    <div class="plan-main">The Enchanted Garden</div>
+                    <div class="plan-detail">123 Pixie Dust Lane, Singapore</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── DRESS CODE ── -->
+        <section class="dress-section">
+            <h2 class="plan-title">Dress Code</h2>
+            <div class="dress-card">
+                <span class="dress-star">⭐</span>
+                <div>
+                    <div class="dress-main">Whimsical or Magical</div>
+                    <div class="dress-sub">Let your imagination run wild!</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── RSVP ── -->
+        <section class="rsvp-section">
+            <h2 class="rsvp-title">Will you<br>join us?</h2>
+            <p class="rsvp-deadline">PLEASE LET US KNOW BY JUNE 15TH</p>
+
+            <form id="rsvp-form">
+                <label for="name">YOUR NAME</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Alice Wonderland" required>
+
+                <label for="guests">NUMBER OF GUESTS</label>
+                <select id="guests" name="guests">
+                    <option value="1">Just Me (1)</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5+ Guests</option>
+                </select>
+
+                <label for="email">EMAIL ADDRESS</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+
+                <label for="comments">BIRTHDAY WISH (OPTIONAL)</label>
+                <textarea id="comments" name="comments" rows="3" placeholder="Write something magical..."></textarea>
+
+                <button type="submit" class="rsvp-btn">Yay, I'm coming! ✨</button>
+            </form>
+
+            <div id="success-msg" class="success-msg" style="display:none;">
+                🎊 Yay! See you at the party!
+            </div>
+
+            <!-- Guest list -->
+            <div id="guest-section" style="display:none;">
+                <p class="guests-coming-label">🎈 WHO'S COMING</p>
+                <ul id="guest-list"></ul>
+            </div>
+
+            <p class="hero-footer-text">SEE YOU THERE FOR A MAGICAL TIME!</p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
